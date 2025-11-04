@@ -1,5 +1,7 @@
 *This is an early release. Some features are not yet fully implemented.*
 
+> **Fork Notice:** This is a fork of [tliron/glsp](https://github.com/tliron/glsp) maintained at [busy-bee/glsp](https://github.com/busy-bee/glsp) with additional features required by the BeeLang Language Server.
+
 GLSP
 ====
 
